@@ -41,41 +41,117 @@ Instead of searching for individual programs across different websites, students
 ## 🗂️ Repository Structure
 
 ```text
-Python-for-Students-9-12/
+StudentPy/
 │
 ├── Class-09/
 │   ├── Basics/
 │   ├── Variables/
 │   ├── Input-Output/
 │   ├── Conditions/
+│   ├── Practice/
 │   └── Loops/
 │
 ├── Class-10/
-│   ├── Strings/
-│   ├── Lists/
+│   ├── Dictionaries/
+│   ├── File-Handling/
 │   ├── Functions/
-│   └── Practical-Programs/
+│   ├── Lists/
+│   ├── Strings/
+│   └── Tuples/
 │
 ├── Class-11/
-│   ├── Python-Basics/
-│   ├── Lists-Tuples-Dictionaries/
-│   ├── Functions/
-│   ├── File-Handling/
-│   └── Practical-Programs/
+│   ├── Advanced-Functions/
+│   ├── Lists/
+│   ├── Modules/
+│   ├── Number-Logic/
+│   ├── Sets/
+│   └── Strings/
 │
 ├── Class-12/
-│   ├── Advanced-Python/
-│   ├── Database/
-│   ├── SQL/
-│   ├── Pandas/
-│   └── Practical-Programs/
-│
-└── Mini-Projects/
-    ├── Calculator/
-    ├── Quiz/
-    ├── Number-Guessing-Game/
-    └── Student-Record-System/
+│   ├── Data-Structures/
+│   ├── Exception-Handling/
+│   ├── File-Handling/
+│   ├── Projects/
+│   └── SQL-Python/
+└── Bonus-Python/
+    ├── HackerRank-Style/
+    └── LeetCode-Style/
 ```
+
+---
+
+## 📘 Class 11 and Class 12 Program Index
+
+The existing Class 9–11 folders already cover introductory input/output,
+conditions, loops, basic patterns, strings, lists, tuples, dictionaries,
+functions, modules, and text-file operations. The additions below focus on
+distinct questions and the Class 12 file, data-structure, validation, and
+database applications that were not already represented.
+
+### Class 11 Python
+
+| Topic | Program |
+|---|---|
+| Prime numbers | [Print primes in a range](Class-11/Number-Logic/primes_in_range.py) |
+| Fibonacci sequence | [Generate Fibonacci terms](Class-11/Number-Logic/fibonacci_sequence.py) |
+| Armstrong numbers | [Check an Armstrong number](Class-11/Number-Logic/armstrong_number.py) |
+| Palindrome numbers | [Check a number palindrome](Class-11/Number-Logic/number_palindrome.py) |
+| GCD and LCM | [Find GCD and LCM](Class-11/Number-Logic/gcd_lcm.py) |
+| Series | [Sum an alternating series](Class-11/Number-Logic/alternating_series.py) |
+| Strings | [Check whether phrases are anagrams](Class-11/Strings/anagram.py) |
+| Lists | [Merge two sorted lists](Class-11/Lists/merge_sorted_lists.py) |
+
+### Class 12 Python
+
+| Topic | Program |
+|---|---|
+| Text files | [Count vowels in a text file](Class-12/File-Handling/count_file_vowels.py) |
+| Binary files and pickle | [Manage student records with pickle](Class-12/File-Handling/pickle_student_records.py) |
+| CSV files | [Write, read, and filter student CSV records](Class-12/File-Handling/csv_student_filter.py) |
+| Stack | [Use a list as a menu-driven stack](Class-12/Data-Structures/stack.py) |
+| Queue | [Use a list as a menu-driven queue](Class-12/Data-Structures/queue.py) |
+| Input validation | [Validate student marks with exceptions](Class-12/Exception-Handling/student_validation.py) |
+| Mini-project | [Simulate a bank account](Class-12/Projects/bank_account.py) |
+
+### Class 12 SQL with Python
+
+| Topic | Program |
+|---|---|
+| SQLite setup and constraints | [Create a constrained SQLite table](Class-12/SQL-Python/sqlite_constraints.py) |
+| Parameterized CRUD | [Insert, select, update, and delete safely](Class-12/SQL-Python/parameterized_crud.py) |
+| Queries and joins | [Filter, sort, join, and aggregate records](Class-12/SQL-Python/queries_and_joins.py) |
+| Database application | [Build a student results database](Class-12/SQL-Python/student_results.py) |
+| Database application | [Manage inventory and record sales](Class-12/SQL-Python/inventory_database.py) |
+
+All SQL examples use Python's built-in `sqlite3` module, so they run locally
+without installing or configuring a database server. Values supplied by Python
+are passed with placeholders rather than combined into query strings.
+
+## 🏆 Bonus Competitive-Programming Python
+
+These are advanced, standalone Python challenges, separate from the school
+curriculum and SQL examples. They use platform-style interfaces: LeetCode-style
+`Solution` methods, or HackerRank-style standard input/output. The questions
+and explanations here are original practice summaries, not copied platform
+statements.
+
+### LeetCode-style
+
+| Challenge | Main concept |
+|---|---|
+| [Two Sum](Bonus-Python/LeetCode-Style/two_sum.py) | One-pass hash map |
+| [Merge Intervals](Bonus-Python/LeetCode-Style/merge_intervals.py) | Sorting and range merging |
+| [Coin Change](Bonus-Python/LeetCode-Style/coin_change.py) | Bottom-up dynamic programming |
+| [Longest Unique Substring](Bonus-Python/LeetCode-Style/longest_unique_substring.py) | Sliding window |
+
+### HackerRank-style
+
+| Challenge | Main concept |
+|---|---|
+| [Frequency Queries](Bonus-Python/HackerRank-Style/frequency_queries.py) | Two-level frequency maps |
+| [Array Range Updates](Bonus-Python/HackerRank-Style/array_range_updates.py) | Difference array and prefix sum |
+| [Graph Reach](Bonus-Python/HackerRank-Style/graph_reach.py) | Breadth-first search |
+| [Minimum Swaps](Bonus-Python/HackerRank-Style/minimum_swaps.py) | Index tracking and greedy swaps |
 
 ---
 
