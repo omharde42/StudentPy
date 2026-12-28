@@ -88,6 +88,21 @@ functions, modules, and text-file operations. The additions below focus on
 distinct questions and the Class 12 file, data-structure, validation, and
 database applications that were not already represented.
 
+## 📖 Class Notes
+
+Start with the notes for your class level, or begin at Class 9 if you are new
+to Python. Each class guide explains its topics, links to runnable examples,
+and includes five additional practice questions per topic. The bonus guide
+includes 15 LeetCode and 15 HackerRank practice recommendations with hints.
+
+| Class | Topics and notes |
+|---|---|
+| Class 9 | [Python fundamentals, variables, input/output, conditions, and loops](Class-09/NOTES.md) |
+| Class 10 | [Functions, strings, lists, tuples, dictionaries, and files](Class-10/NOTES.md) |
+| Class 11 | [Sets, advanced functions, modules, number logic, and complexity](Class-11/NOTES.md) |
+| Class 12 | [Exceptions, files, data structures, classes, and SQL](Class-12/NOTES.md) |
+| Bonus | [Competitive-programming patterns and HackerRank/LeetCode practice](Bonus-Python/NOTES.md) |
+
 ### Class 11 Python
 
 | Topic | Program |
