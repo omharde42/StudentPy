@@ -73,10 +73,24 @@ StudentPy/
 │   ├── File-Handling/
 │   ├── Projects/
 │   └── SQL-Python/
-└── Bonus-Python/
-    ├── HackerRank-Style/
-    └── LeetCode-Style/
+├── Bonus-Python/
+│   ├── HackerRank-Style/
+│   └── LeetCode-Style/
+└── Python-Interview-Questions/
+    ├── Python fundamentals, coding, OOP, and algorithms
+    └── Python integrations and real-project topics
 ```
+
+---
+
+## 💼 Python Interview Preparation
+
+The [Python Interview Questions](Python-Interview-Questions/README.md)
+collection has 130 standalone Python question files for students and job
+seekers. Each file contains one question, its solution, a clear explanation,
+and why the topic is useful. The advanced set adds original Python
+integrations with SQL, HTML/CSS, JavaScript APIs, data formats, and developer
+tools without repeating the core questions.
 
 ---
 
