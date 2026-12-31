@@ -1,4 +1,10 @@
-#Studentpy
+<p align="center">
+     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=Header"/>
+</p>
+
+<div align="center">
+
+## Studentpy ##
 
 > A beginner-friendly Python code library for students from **Class 9 to Class 12**.
 
@@ -450,3 +456,10 @@ Don't just run the code.
 **Break it. Change it. Fix it. Improve it. Build something new.**
 
 That's how you actually learn programming.
+--------------------------
+
+<p align="center">
+     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=footer"/>
+</p>
+
+<div align="center">
