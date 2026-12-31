@@ -202,3 +202,9 @@ Then try the [competitive-programming practice guide](../Bonus-Python/NOTES.md).
 
 Class 12 applies Python to robust input handling, files, data structures, and
 SQL databases. Continue to [Class 12 notes](../Class-12/NOTES.md).
+
+## 20 additional question examples
+
+Try these class-level questions after reviewing the topics above. Each has a separate runnable Python file and matching notes page.
+
+See the [20-question index](Practice-Questions/README.md).

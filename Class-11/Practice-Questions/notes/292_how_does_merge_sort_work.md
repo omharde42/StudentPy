@@ -1,0 +1,29 @@
+# Question 292: How does merge sort work?
+
+**Level:** Important
+**Topic:** Class-11
+
+## Explanation
+
+Choose structures by operation costs and required semantics. Dictionaries and sets offer average constant-time membership; sorting often costs O(n log n); binary search requires sorted input.
+
+**Key idea:** Explain the behavior named in the question, identify the relevant Python construct, and consider what changes for an empty, missing, or boundary input when applicable.
+
+## Example
+
+The matching [Python file](../292_how_does_merge_sort_work.py) contains this runnable example:
+
+```python
+def has_duplicate(values): return len(values) != len(set(values))
+print(has_duplicate([1, 2, 1]))
+```
+
+**Output:**
+
+```text
+True
+```
+
+## Check your understanding
+
+Predict the output before running the file. Then change one input and explain the result.

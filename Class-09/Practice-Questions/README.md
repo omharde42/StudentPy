@@ -1,0 +1,26 @@
+# Class-09 — 20 Topic Questions
+
+Twenty standalone questions selected for this class level. Each question file has a matching explanation and runnable example. Difficulty progresses from Standard to Important to Advanced.
+
+| No. | Level | Question | Python example | Notes |
+|---:|---|---|---|---|
+| 01 | Standard | [What happens when Python runs a script?](notes/001_what_happens_when_python_runs_a_script.md) | [`001_what_happens_when_python_runs_a_script.py`](001_what_happens_when_python_runs_a_script.py) | [Notes](notes/001_what_happens_when_python_runs_a_script.md) |
+| 02 | Standard | [How do you print text to the terminal?](notes/002_how_do_you_print_text_to_the_terminal.md) | [`002_how_do_you_print_text_to_the_terminal.py`](002_how_do_you_print_text_to_the_terminal.py) | [Notes](notes/002_how_do_you_print_text_to_the_terminal.md) |
+| 03 | Standard | [How do comments differ from statements?](notes/003_how_do_comments_differ_from_statements.md) | [`003_how_do_comments_differ_from_statements.py`](003_how_do_comments_differ_from_statements.py) | [Notes](notes/003_how_do_comments_differ_from_statements.md) |
+| 04 | Standard | [Why is indentation significant?](notes/004_why_is_indentation_significant.md) | [`004_why_is_indentation_significant.py`](004_why_is_indentation_significant.py) | [Notes](notes/004_why_is_indentation_significant.md) |
+| 05 | Standard | [How do you assign a variable?](notes/005_how_do_you_assign_a_variable.md) | [`005_how_do_you_assign_a_variable.py`](005_how_do_you_assign_a_variable.py) | [Notes](notes/005_how_do_you_assign_a_variable.md) |
+| 06 | Standard | [What makes a variable name valid?](notes/006_what_makes_a_variable_name_valid.md) | [`006_what_makes_a_variable_name_valid.py`](006_what_makes_a_variable_name_valid.py) | [Notes](notes/006_what_makes_a_variable_name_valid.md) |
+| 07 | Standard | [How can one value be assigned to several names?](notes/007_how_can_one_value_be_assigned_to_several_names.md) | [`007_how_can_one_value_be_assigned_to_several_names.py`](007_how_can_one_value_be_assigned_to_several_names.py) | [Notes](notes/007_how_can_one_value_be_assigned_to_several_names.md) |
+| 08 | Standard | [What is multiple assignment?](notes/008_what_is_multiple_assignment.md) | [`008_what_is_multiple_assignment.py`](008_what_is_multiple_assignment.py) | [Notes](notes/008_what_is_multiple_assignment.md) |
+| 09 | Important | [How does the walrus operator work?](notes/009_how_does_the_walrus_operator_work.md) | [`009_how_does_the_walrus_operator_work.py`](009_how_does_the_walrus_operator_work.py) | [Notes](notes/009_how_does_the_walrus_operator_work.md) |
+| 10 | Important | [What is the convention for constants?](notes/010_what_is_the_convention_for_constants.md) | [`010_what_is_the_convention_for_constants.py`](010_what_is_the_convention_for_constants.py) | [Notes](notes/010_what_is_the_convention_for_constants.md) |
+| 11 | Important | [How can repr() inspect a value?](notes/011_how_can_repr_inspect_a_value.md) | [`011_how_can_repr_inspect_a_value.py`](011_how_can_repr_inspect_a_value.py) | [Notes](notes/011_how_can_repr_inspect_a_value.md) |
+| 12 | Important | [What does __name__ contain?](notes/012_what_does_name_contain.md) | [`012_what_does_name_contain.py`](012_what_does_name_contain.py) | [Notes](notes/012_what_does_name_contain.md) |
+| 13 | Important | [Why use the main guard?](notes/013_why_use_the_main_guard.md) | [`013_why_use_the_main_guard.py`](013_why_use_the_main_guard.py) | [Notes](notes/013_why_use_the_main_guard.md) |
+| 14 | Important | [How do command-line arguments work?](notes/014_how_do_command_line_arguments_work.md) | [`014_how_do_command_line_arguments_work.py`](014_how_do_command_line_arguments_work.py) | [Notes](notes/014_how_do_command_line_arguments_work.md) |
+| 15 | Important | [What is a docstring?](notes/015_what_is_a_docstring.md) | [`015_what_is_a_docstring.py`](015_what_is_a_docstring.py) | [Notes](notes/015_what_is_a_docstring.md) |
+| 16 | Advanced | [How do f-strings insert values?](notes/016_how_do_f_strings_insert_values.md) | [`016_how_do_f_strings_insert_values.py`](016_how_do_f_strings_insert_values.py) | [Notes](notes/016_how_do_f_strings_insert_values.md) |
+| 17 | Advanced | [How do f-strings format numbers?](notes/017_how_do_f_strings_format_numbers.md) | [`017_how_do_f_strings_format_numbers.py`](017_how_do_f_strings_format_numbers.py) | [Notes](notes/017_how_do_f_strings_format_numbers.md) |
+| 18 | Advanced | [How do print() and return differ?](notes/018_how_do_print_and_return_differ.md) | [`018_how_do_print_and_return_differ.py`](018_how_do_print_and_return_differ.py) | [Notes](notes/018_how_do_print_and_return_differ.md) |
+| 19 | Advanced | [How can long expressions be split?](notes/019_how_can_long_expressions_be_split.md) | [`019_how_can_long_expressions_be_split.py`](019_how_can_long_expressions_be_split.py) | [Notes](notes/019_how_can_long_expressions_be_split.md) |
+| 20 | Advanced | [How should a Python file be organized?](notes/020_how_should_a_python_file_be_organized.md) | [`020_how_should_a_python_file_be_organized.py`](020_how_should_a_python_file_be_organized.py) | [Notes](notes/020_how_should_a_python_file_be_organized.md) |

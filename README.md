@@ -1,4 +1,4 @@
-#Studentpy 
+#Studentpy
 
 > A beginner-friendly Python code library for students from **Class 9 to Class 12**.
 
@@ -76,9 +76,13 @@ StudentPy/
 ├── Bonus-Python/
 │   ├── HackerRank-Style/
 │   └── LeetCode-Style/
-└── Python-Interview-Questions/
-    ├── Python fundamentals, coding, OOP, and algorithms
-    └── Python integrations and real-project topics
+├── Python-Interview-Questions/
+│   ├── Python fundamentals, coding, OOP, and algorithms
+│   └── Python integrations and real-project topics
+└── limitless/
+    ├── 320 question-and-example files with matching notes
+    ├── Topic index and learning path
+    └── 10 unsolved practice questions
 ```
 
 ---
@@ -91,6 +95,11 @@ seekers. Each file contains one question, its solution, a clear explanation,
 and why the topic is useful. The advanced set adds original Python
 integrations with SQL, HTML/CSS, JavaScript APIs, data formats, and developer
 tools without repeating the core questions.
+
+For a broader, topic-by-topic learning path, see the [Limitless Python
+Guide](limitless/README.md). It contains 320 individually numbered Python
+questions, runnable examples, matching notes, difficulty labels, and 10
+separate unsolved exercises.
 
 ---
 
@@ -111,10 +120,10 @@ includes 15 LeetCode and 15 HackerRank practice recommendations with hints.
 
 | Class | Topics and notes |
 |---|---|
-| Class 9 | [Python fundamentals, variables, input/output, conditions, and loops](Class-09/NOTES.md) |
-| Class 10 | [Functions, strings, lists, tuples, dictionaries, and files](Class-10/NOTES.md) |
-| Class 11 | [Sets, advanced functions, modules, number logic, and complexity](Class-11/NOTES.md) |
-| Class 12 | [Exceptions, files, data structures, classes, and SQL](Class-12/NOTES.md) |
+| Class 9 | [Python fundamentals, variables, input/output, conditions, and loops](Class-09/NOTES.md) · [20 question examples](Class-09/Practice-Questions/README.md) |
+| Class 10 | [Functions, strings, lists, tuples, dictionaries, and files](Class-10/NOTES.md) · [20 question examples](Class-10/Practice-Questions/README.md) |
+| Class 11 | [Sets, advanced functions, modules, number logic, and complexity](Class-11/NOTES.md) · [20 question examples](Class-11/Practice-Questions/README.md) |
+| Class 12 | [Exceptions, files, data structures, classes, and SQL](Class-12/NOTES.md) · [20 question examples](Class-12/Practice-Questions/README.md) |
 | Bonus | [Competitive-programming patterns and HackerRank/LeetCode practice](Bonus-Python/NOTES.md) |
 
 ### Class 11 Python

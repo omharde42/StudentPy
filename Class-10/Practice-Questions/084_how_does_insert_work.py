@@ -1,0 +1,11 @@
+"""Question 084: How does insert() work?
+
+Level: Standard
+Topic: Lists, Tuples, and Sequences
+Matching explanation: notes/084_how_does_insert_work.md
+
+Run this example and explain its output.
+"""
+
+matrix = [[0] * 2 for _ in range(3)]
+print(matrix)

@@ -1,0 +1,26 @@
+# Class-11 — 20 Topic Questions
+
+Twenty standalone questions selected for this class level. Each question file has a matching explanation and runnable example. Difficulty progresses from Standard to Important to Advanced.
+
+| No. | Level | Question | Python example | Notes |
+|---:|---|---|---|---|
+| 01 | Standard | [What does Big O describe?](notes/281_what_does_big_o_describe.md) | [`281_what_does_big_o_describe.py`](281_what_does_big_o_describe.py) | [Notes](notes/281_what_does_big_o_describe.md) |
+| 02 | Standard | [How do O(1), O(n), and O(n squared) differ?](notes/282_how_do_o_1_o_n_and_o_n_squared_differ.md) | [`282_how_do_o_1_o_n_and_o_n_squared_differ.py`](282_how_do_o_1_o_n_and_o_n_squared_differ.py) | [Notes](notes/282_how_do_o_1_o_n_and_o_n_squared_differ.md) |
+| 03 | Standard | [When is a dictionary better than a list?](notes/283_when_is_a_dictionary_better_than_a_list.md) | [`283_when_is_a_dictionary_better_than_a_list.py`](283_when_is_a_dictionary_better_than_a_list.py) | [Notes](notes/283_when_is_a_dictionary_better_than_a_list.md) |
+| 04 | Standard | [How do you implement linear search?](notes/284_how_do_you_implement_linear_search.md) | [`284_how_do_you_implement_linear_search.py`](284_how_do_you_implement_linear_search.py) | [Notes](notes/284_how_do_you_implement_linear_search.md) |
+| 05 | Standard | [What precondition does binary search require?](notes/285_what_precondition_does_binary_search_require.md) | [`285_what_precondition_does_binary_search_require.py`](285_what_precondition_does_binary_search_require.py) | [Notes](notes/285_what_precondition_does_binary_search_require.md) |
+| 06 | Standard | [How do you implement binary search?](notes/286_how_do_you_implement_binary_search.md) | [`286_how_do_you_implement_binary_search.py`](286_how_do_you_implement_binary_search.py) | [Notes](notes/286_how_do_you_implement_binary_search.md) |
+| 07 | Standard | [What data structure implements a stack?](notes/287_what_data_structure_implements_a_stack.md) | [`287_what_data_structure_implements_a_stack.py`](287_what_data_structure_implements_a_stack.py) | [Notes](notes/287_what_data_structure_implements_a_stack.md) |
+| 08 | Standard | [How should a FIFO queue be implemented?](notes/288_how_should_a_fifo_queue_be_implemented.md) | [`288_how_should_a_fifo_queue_be_implemented.py`](288_how_should_a_fifo_queue_be_implemented.py) | [Notes](notes/288_how_should_a_fifo_queue_be_implemented.md) |
+| 09 | Important | [What is breadth-first search?](notes/289_what_is_breadth_first_search.md) | [`289_what_is_breadth_first_search.py`](289_what_is_breadth_first_search.py) | [Notes](notes/289_what_is_breadth_first_search.md) |
+| 10 | Important | [What is depth-first search?](notes/290_what_is_depth_first_search.md) | [`290_what_is_depth_first_search.py`](290_what_is_depth_first_search.py) | [Notes](notes/290_what_is_depth_first_search.md) |
+| 11 | Important | [How do you detect duplicates efficiently?](notes/291_how_do_you_detect_duplicates_efficiently.md) | [`291_how_do_you_detect_duplicates_efficiently.py`](291_how_do_you_detect_duplicates_efficiently.py) | [Notes](notes/291_how_do_you_detect_duplicates_efficiently.md) |
+| 12 | Important | [How does merge sort work?](notes/292_how_does_merge_sort_work.md) | [`292_how_does_merge_sort_work.py`](292_how_does_merge_sort_work.py) | [Notes](notes/292_how_does_merge_sort_work.md) |
+| 13 | Important | [What is stable sorting?](notes/293_what_is_stable_sorting.md) | [`293_what_is_stable_sorting.py`](293_what_is_stable_sorting.py) | [Notes](notes/293_what_is_stable_sorting.md) |
+| 14 | Important | [How can two pointers solve pair sum?](notes/294_how_can_two_pointers_solve_pair_sum.md) | [`294_how_can_two_pointers_solve_pair_sum.py`](294_how_can_two_pointers_solve_pair_sum.py) | [Notes](notes/294_how_can_two_pointers_solve_pair_sum.md) |
+| 15 | Important | [What is a sliding window?](notes/295_what_is_a_sliding_window.md) | [`295_what_is_a_sliding_window.py`](295_what_is_a_sliding_window.py) | [Notes](notes/295_what_is_a_sliding_window.md) |
+| 16 | Advanced | [What is dynamic programming?](notes/296_what_is_dynamic_programming.md) | [`296_what_is_dynamic_programming.py`](296_what_is_dynamic_programming.py) | [Notes](notes/296_what_is_dynamic_programming.md) |
+| 17 | Advanced | [How can memoization improve recursion?](notes/297_how_can_memoization_improve_recursion.md) | [`297_how_can_memoization_improve_recursion.py`](297_how_can_memoization_improve_recursion.py) | [Notes](notes/297_how_can_memoization_improve_recursion.md) |
+| 18 | Advanced | [How do you find most frequent items?](notes/298_how_do_you_find_most_frequent_items.md) | [`298_how_do_you_find_most_frequent_items.py`](298_how_do_you_find_most_frequent_items.py) | [Notes](notes/298_how_do_you_find_most_frequent_items.md) |
+| 19 | Advanced | [How do you traverse a graph?](notes/299_how_do_you_traverse_a_graph.md) | [`299_how_do_you_traverse_a_graph.py`](299_how_do_you_traverse_a_graph.py) | [Notes](notes/299_how_do_you_traverse_a_graph.md) |
+| 20 | Advanced | [How do you choose algorithm edge cases?](notes/300_how_do_you_choose_algorithm_edge_cases.md) | [`300_how_do_you_choose_algorithm_edge_cases.py`](300_how_do_you_choose_algorithm_edge_cases.py) | [Notes](notes/300_how_do_you_choose_algorithm_edge_cases.md) |

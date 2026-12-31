@@ -1,0 +1,26 @@
+# Class-12 — 20 Topic Questions
+
+Twenty standalone questions selected for this class level. Each question file has a matching explanation and runnable example. Difficulty progresses from Standard to Important to Advanced.
+
+| No. | Level | Question | Python example | Notes |
+|---:|---|---|---|---|
+| 01 | Standard | [How do you connect to SQLite?](notes/301_how_do_you_connect_to_sqlite.md) | [`301_how_do_you_connect_to_sqlite.py`](301_how_do_you_connect_to_sqlite.py) | [Notes](notes/301_how_do_you_connect_to_sqlite.md) |
+| 02 | Standard | [Why use SQL placeholders?](notes/302_why_use_sql_placeholders.md) | [`302_why_use_sql_placeholders.py`](302_why_use_sql_placeholders.py) | [Notes](notes/302_why_use_sql_placeholders.md) |
+| 03 | Standard | [How do transactions commit or roll back?](notes/303_how_do_transactions_commit_or_roll_back.md) | [`303_how_do_transactions_commit_or_roll_back.py`](303_how_do_transactions_commit_or_roll_back.py) | [Notes](notes/303_how_do_transactions_commit_or_roll_back.md) |
+| 04 | Standard | [What is an HTTP request and response?](notes/304_what_is_an_http_request_and_response.md) | [`304_what_is_an_http_request_and_response.py`](304_what_is_an_http_request_and_response.py) | [Notes](notes/304_what_is_an_http_request_and_response.md) |
+| 05 | Standard | [Why set API timeouts?](notes/305_why_set_api_timeouts.md) | [`305_why_set_api_timeouts.py`](305_why_set_api_timeouts.py) | [Notes](notes/305_why_set_api_timeouts.md) |
+| 06 | Standard | [How do you parse JSON responses?](notes/306_how_do_you_parse_json_responses.md) | [`306_how_do_you_parse_json_responses.py`](306_how_do_you_parse_json_responses.py) | [Notes](notes/306_how_do_you_parse_json_responses.md) |
+| 07 | Standard | [Why validate external input?](notes/307_why_validate_external_input.md) | [`307_why_validate_external_input.py`](307_why_validate_external_input.py) | [Notes](notes/307_why_validate_external_input.md) |
+| 08 | Standard | [How should passwords be stored?](notes/308_how_should_passwords_be_stored.md) | [`308_how_should_passwords_be_stored.py`](308_how_should_passwords_be_stored.py) | [Notes](notes/308_how_should_passwords_be_stored.md) |
+| 09 | Important | [Where should API keys be kept?](notes/309_where_should_api_keys_be_kept.md) | [`309_where_should_api_keys_be_kept.py`](309_where_should_api_keys_be_kept.py) | [Notes](notes/309_where_should_api_keys_be_kept.md) |
+| 10 | Important | [What is least privilege?](notes/310_what_is_least_privilege.md) | [`310_what_is_least_privilege.py`](310_what_is_least_privilege.py) | [Notes](notes/310_what_is_least_privilege.md) |
+| 11 | Important | [How can subprocess.run execute commands safely?](notes/311_how_can_subprocess_run_execute_commands_safely.md) | [`311_how_can_subprocess_run_execute_commands_safely.py`](311_how_can_subprocess_run_execute_commands_safely.py) | [Notes](notes/311_how_can_subprocess_run_execute_commands_safely.md) |
+| 12 | Important | [Why avoid shell=True for untrusted input?](notes/312_why_avoid_shell_true_for_untrusted_input.md) | [`312_why_avoid_shell_true_for_untrusted_input.py`](312_why_avoid_shell_true_for_untrusted_input.py) | [Notes](notes/312_why_avoid_shell_true_for_untrusted_input.md) |
+| 13 | Important | [How do you prevent path traversal?](notes/313_how_do_you_prevent_path_traversal.md) | [`313_how_do_you_prevent_path_traversal.py`](313_how_do_you_prevent_path_traversal.py) | [Notes](notes/313_how_do_you_prevent_path_traversal.md) |
+| 14 | Important | [How do you escape HTML output?](notes/314_how_do_you_escape_html_output.md) | [`314_how_do_you_escape_html_output.py`](314_how_do_you_escape_html_output.py) | [Notes](notes/314_how_do_you_escape_html_output.md) |
+| 15 | Important | [Why is pickle unsafe for untrusted data?](notes/315_why_is_pickle_unsafe_for_untrusted_data.md) | [`315_why_is_pickle_unsafe_for_untrusted_data.py`](315_why_is_pickle_unsafe_for_untrusted_data.py) | [Notes](notes/315_why_is_pickle_unsafe_for_untrusted_data.md) |
+| 16 | Advanced | [What is dependency pinning?](notes/316_what_is_dependency_pinning.md) | [`316_what_is_dependency_pinning.py`](316_what_is_dependency_pinning.py) | [Notes](notes/316_what_is_dependency_pinning.md) |
+| 17 | Advanced | [What should production errors reveal?](notes/317_what_should_production_errors_reveal.md) | [`317_what_should_production_errors_reveal.py`](317_what_should_production_errors_reveal.py) | [Notes](notes/317_what_should_production_errors_reveal.md) |
+| 18 | Advanced | [How do transactions protect consistency?](notes/318_how_do_transactions_protect_consistency.md) | [`318_how_do_transactions_protect_consistency.py`](318_how_do_transactions_protect_consistency.py) | [Notes](notes/318_how_do_transactions_protect_consistency.md) |
+| 19 | Advanced | [What is rate limiting?](notes/319_what_is_rate_limiting.md) | [`319_what_is_rate_limiting.py`](319_what_is_rate_limiting.py) | [Notes](notes/319_what_is_rate_limiting.md) |
+| 20 | Advanced | [What should you check before deployment?](notes/320_what_should_you_check_before_deployment.md) | [`320_what_should_you_check_before_deployment.py`](320_what_should_you_check_before_deployment.py) | [Notes](notes/320_what_should_you_check_before_deployment.md) |
