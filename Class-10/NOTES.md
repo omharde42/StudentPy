@@ -198,3 +198,9 @@ for empty input or repeated values.
 
 Class 11 studies sets, recursion, flexible functions, modules, and algorithmic
 problem solving. Continue to [Class 11 notes](../Class-11/NOTES.md).
+
+## 20 additional question examples
+
+Try these class-level questions after reviewing the topics above. Each has a separate runnable Python file and matching notes page.
+
+See the [20-question index](Practice-Questions/README.md).

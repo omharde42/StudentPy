@@ -1,0 +1,29 @@
+# Question 032: What are truthy and falsy values?
+
+**Level:** Important
+**Topic:** Types, Values, and Operators
+
+## Explanation
+
+Python values have types such as int, float, str, bool, list, and NoneType. Operators combine and compare them; explicit conversion and numeric precision matter.
+
+**Key idea:** Explain the behavior named in the question, identify the relevant Python construct, and consider what changes for an empty, missing, or boundary input when applicable.
+
+## Example
+
+The matching [Python file](../../questions/types_and_operators/032_what_are_truthy_and_falsy_values.py) contains this runnable example:
+
+```python
+from decimal import Decimal
+print(Decimal("0.1") + Decimal("0.2"))
+```
+
+**Output:**
+
+```text
+0.3
+```
+
+## Check your understanding
+
+Predict the output before running the file. Then change one input and explain the result.

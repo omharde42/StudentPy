@@ -223,3 +223,9 @@ Trace a small example by hand before coding.
 
 Class 10 introduces reusable functions, strings, collections, and files.
 Continue to [Class 10 notes](../Class-10/NOTES.md).
+
+## 20 additional question examples
+
+Try these class-level questions after reviewing the topics above. Each has a separate runnable Python file and matching notes page.
+
+See the [20-question index](Practice-Questions/README.md).

@@ -220,3 +220,9 @@ file streaming, and database storage.
 Use the [repository home page](../README.md) to navigate all class notes and
 examples. Python's official tutorial is a useful reference after you have
 worked through the beginner path: <https://docs.python.org/3/tutorial/>.
+
+## 20 additional question examples
+
+Try these class-level questions after reviewing the topics above. Each has a separate runnable Python file and matching notes page.
+
+See the [20-question index](Practice-Questions/README.md).
